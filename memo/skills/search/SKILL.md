@@ -6,7 +6,7 @@ argument-hint: "[project] <question>"
 
 Search shared project lessons in Lumina Memo. The text the user gave with this command is the question, optionally starting with a project name.
 
-1. If the user did not name a project and the workspace root has a `.lumina-memo.json` file, use its `project_id` and skip to step 3. Otherwise call `list_scopes` on the `lumina-memo` MCP server to get the readable projects.
+1. If the user did not name a project and the "Lumina Memo" section of the workspace instructions (`CLAUDE.md` or `AGENTS.md`), `.lumina-memo.json` at the workspace root, or the open Revit model's unique ID gives one, use it and skip to step 3. Otherwise call `list_scopes` on the `lumina-memo` MCP server to get the readable projects.
 2. Choose the project:
    - If the user named one, match it against the titles and project IDs.
    - If exactly one project is readable, use it.

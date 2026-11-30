@@ -18,13 +18,16 @@ Link this workspace to one Lumina Memo project. The text the user gave with this
    }
    ```
 
-5. Ask whether to add a short note to the workspace's agent instructions file (`CLAUDE.md` for Claude Code, `AGENTS.md` for Codex). Only if the user agrees, append:
+5. Record the project in the workspace's agent instructions file, so every later conversation knows which project to read without listing projects: `CLAUDE.md` for Claude Code, `AGENTS.md` for Codex, at the workspace root. Create the file if it does not exist. If it already has a `## Lumina Memo` section, replace that section; otherwise append it. Use exactly this, with the values from step 4:
 
    ```
    ## Lumina Memo
-   This workspace is linked to the Lumina Memo project in `.lumina-memo.json`.
-   Check the project's shared conventions with the memo `brief` command before starting work.
+   This workspace uses the Lumina Memo project "<project title>" (project ID `<project_id>`).
+   When a task depends on this project's conventions, look them up in Lumina Memo with that project ID.
+   Save, edit or delete memories only when the user asks.
    ```
+
+   Tell the user you added it and that they can commit it so colleagues get the same link. Leave everything else in the file untouched.
 
 6. Report the linked project and list the commands now available: `brief`, `search`, `check`, `memory`, `remember`, `status`.
 
