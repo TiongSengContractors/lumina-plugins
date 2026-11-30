@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "lumina",
+      "name": "lumina-tsc",
       "source": "./plugin",
       "description": "Look up and share project lessons in Lumina Memo."
     }
