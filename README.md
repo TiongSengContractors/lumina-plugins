@@ -4,7 +4,7 @@ Plugins for Claude Code and Codex that connect to Lumina services at Tiong Seng 
 
 ## memo
 
-Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo MCP endpoint and adds eight commands. You need a Lumina account with access to at least one project; without one, sign-in succeeds but the project list is empty.
+Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo MCP endpoint and adds eleven commands. You need a Lumina account with access to at least one project; without one, sign-in succeeds but the project list is empty.
 
 | Command | What it does |
 | --- | --- |
@@ -14,8 +14,11 @@ Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo 
 | `/memo:brief <task>` | Gathers the conventions that apply to a task before you start. |
 | `/memo:search [project] <question>` | Searches one project's lessons. |
 | `/memo:memory <memory-id>` | Shows one lesson with its source and version. |
+| `/memo:list [mine] [words]` | Lists a project's current lessons, or only yours, newest first. |
 | `/memo:check [what to check]` | Compares current work against the project's lessons. |
 | `/memo:remember <lesson>` | Saves a lesson to the project after you confirm the text. |
+| `/memo:edit <lesson>` | Rewords one of your lessons after you confirm the new text. Administrators can edit any. |
+| `/memo:delete <lesson>` | Removes one of your lessons after you confirm. Administrators can remove any. |
 
 `remember` works only when the Lumina Memo service has saving enabled and your account may share to the project. Otherwise it reports that the service is read-only.
 
@@ -26,8 +29,8 @@ Access comes from your Lumina account's permissions for Lumina Memo. Ask a Lumin
 | Permission | What you can do |
 | --- | --- |
 | Access | Sign in and read every project. |
-| Contribute | Also save lessons with `remember`. |
-| Admin | Also create projects with `init`. Editing and revoking lessons is done in the Lumina Memo admin console. |
+| Contribute | Also save lessons with `remember`, and edit or delete the ones you saved. |
+| Admin | Also create projects with `init`, and edit or delete anyone's lessons. A deleted lesson stays in the project's history in the Lumina Memo admin console. |
 
 A change of permission can take up to 15 minutes to reach the plugin.
 
