@@ -1,7 +1,8 @@
 {
-  "name": "lumina-tsc",
+  "name": "memo",
   "version": "0.1.0",
   "description": "Look up and share project lessons in Lumina Memo.",
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "author": {
+    "name": "Tiong Seng Contractors"
+  }
 }

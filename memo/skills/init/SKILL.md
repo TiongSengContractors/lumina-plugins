@@ -23,7 +23,7 @@ Link this workspace to one Lumina Memo project. The text the user gave with this
    ```
    ## Lumina Memo
    This workspace is linked to the Lumina Memo project in `.lumina-memo.json`.
-   Check the project's shared conventions with the lumina-tsc `brief` command before starting work.
+   Check the project's shared conventions with the memo `brief` command before starting work.
    ```
 
 6. Report the linked project and list the commands now available: `brief`, `search`, `check`, `memory`, `remember`, `status`.
