@@ -8,7 +8,7 @@ Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo 
 
 | Command | What it does |
 | --- | --- |
-| `/memo:init [project]` | Links this workspace to a project by writing `.lumina-memo.json`. |
+| `/memo:init [project]` | Links this workspace to a project by writing `.lumina-memo.json`. An administrator can create the project here if it does not exist yet. |
 | `/memo:status` | Checks the connection and sign-in and shows the linked project. |
 | `/memo:projects` | Lists the projects you can read. |
 | `/memo:brief <task>` | Gathers the conventions that apply to a task before you start. |
@@ -18,6 +18,18 @@ Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo 
 | `/memo:remember <lesson>` | Saves a lesson to the project after you confirm the text. |
 
 `remember` works only when the Lumina Memo service has saving enabled and your account may share to the project. Otherwise it reports that the service is read-only.
+
+## Who can do what
+
+Access comes from your Lumina account's permissions for Lumina Memo. Ask a Lumina administrator to change them.
+
+| Permission | What you can do |
+| --- | --- |
+| Access | Sign in and read every project. |
+| Contribute | Also save lessons with `remember`. |
+| Admin | Also create projects with `init`. Editing and revoking lessons is done in the Lumina Memo admin console. |
+
+A change of permission can take up to 15 minutes to reach the plugin.
 
 ## Install in Claude Code
 
