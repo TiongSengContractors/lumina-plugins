@@ -1,8 +1,9 @@
 {
   "name": "memo",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Look up and share project lessons in Lumina Memo.",
   "author": {
     "name": "Tiong Seng Contractors"
-  }
+  },
+  "icon": "./.claude-plugin/icon.png"
 }

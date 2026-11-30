@@ -1,7 +1,15 @@
 {
   "name": "memo",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Look up and share project lessons in Lumina Memo.",
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Lumina Memo",
+    "shortDescription": "Shared project lessons from Lumina Memo",
+    "developerName": "Tiong Seng Contractors",
+    "brandColor": "#8B5CF6",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
 }

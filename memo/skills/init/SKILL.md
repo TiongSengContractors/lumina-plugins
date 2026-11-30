@@ -32,12 +32,12 @@ The file holds no credentials and can be committed so colleagues share the link.
 
 ## Creating a project
 
-Only when the project the user wants does not exist yet.
+Only when the project the user wants does not exist yet. Never ask the user for a project ID: it is either the Revit model's own unique ID or assigned by the server.
 
 1. If the `lumina-memo` MCP server has no `create_project` tool, say that projects are created by a Lumina Memo administrator in the admin console, and stop.
-2. Check the list from step 1 for a project that is probably the same one under a slightly different name, and ask about it before creating a near-duplicate.
-3. Propose a name and an ID. The name is what people see. The ID is lowercase letters, numbers and hyphens, starts with a letter or number, is at most 63 characters, and is derived from the name without accents, for example "Bến Cảng Harbour 2" becomes `ben-cang-harbour-2`.
-4. Show both and say that the ID is permanent and that everyone in the company will be able to read the project. Wait for the user to confirm or change them. Never create a project the user did not ask for.
-5. Call `create_project` with the confirmed `id` and `title`.
-6. If the server answers that only an administrator can create projects, say so and that an administrator can create it for them; do not retry. If it answers that the ID already exists, call `list_scopes` again and offer to link to that project.
+2. Work out whether this is for a Revit model. If a Revit tool available in this session reports the open model's unique ID (for example a project-information or document tool), use that ID; do not invent or reformat one. If no such tool is available, there is no model ID and the server will assign one.
+3. Look in the list from step 1 for a project already tied to this model: one whose project ID ends with the model's ID. If there is one, link to it (continue from step 3 above) instead of creating another. Also look for a project that is probably the same one under a slightly different name, and ask about it before creating a near-duplicate.
+4. Propose a name: the Revit project name when there is one, otherwise what the user called it. Show the name, say whether it will be tied to the open Revit model, and that everyone in the company will be able to read it. Wait for the user to confirm or change the name. Never create a project the user did not ask for.
+5. Call `create_project` with the confirmed `title`, and `id` only when you have the model's unique ID from step 2.
+6. If the server answers that only an administrator can create projects, say so and that an administrator can create it for them; do not retry. If it answers that the project already exists, call `list_scopes` again and offer to link to that project.
 7. Continue from step 3 above, using the `project_id` and `title` the server returned.
