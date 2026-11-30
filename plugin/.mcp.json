@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lumina-memo": {
+      "type": "http",
+      "url": "https://lumina-memo-rf7et.ondigitalocean.app/mcp"
+    }
+  }
+}

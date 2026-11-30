@@ -1,0 +1,14 @@
+{
+  "name": "memo",
+  "description": "Lumina Memo plugins from Tiong Seng Contractors.",
+  "owner": {
+    "name": "Tiong Seng Contractors"
+  },
+  "plugins": [
+    {
+      "name": "lumina",
+      "source": "./plugin",
+      "description": "Look up and share project lessons in Lumina Memo."
+    }
+  ]
+}
