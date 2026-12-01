@@ -1,7 +1,7 @@
 ---
 name: remember
 description: Save a durable project convention to Lumina Memo so colleagues can find it. Use only when the user explicitly asks to remember, save or share a lesson with the project.
-argument-hint: "<lesson to save>"
+argument-hint: "[topic:] <lesson to save>"
 ---
 
 Save one lesson to the project's shared memory. The text the user gave with this command is the lesson; if it is empty, ask what to save.
@@ -14,6 +14,7 @@ Saved lessons are read by everyone with access to the project, so follow every s
 4. Refuse and explain if the text contains credentials, personal data, or anything the user marked confidential.
 5. Rewrite the lesson as one self-contained convention in the user's language: the rule itself with its subject, conditions and any effective date. Leave out who said it and how it came up. One convention per save.
 6. Call `search_memories` with the lesson to look for an existing equivalent. If one exists, show it and ask whether a new lesson is still wanted.
-7. Show the exact final text and the project title, and wait for the user to confirm.
-8. Call `add_memory` with the `project_id` and the confirmed `text`.
-9. Report the memory ID. If the server refuses, say the account lacks permission to share to this project; do not retry with another project.
+7. Choose a topic. If the user gave one (for example "PBU: …" or "under Dimensions"), use it. Otherwise call `list_topics` and suggest the existing topic that clearly fits, or none. Never invent a topic the user did not give or confirm; a lesson without a topic is fine.
+8. Show the exact final text, the topic (or "no topic") and the project title, and wait for the user to confirm or change them.
+9. Call `add_memory` with the `project_id`, the confirmed `text`, and `topic` when there is one.
+10. Report the memory ID and topic. If the server refuses, say the account lacks permission to share to this project; do not retry with another project.

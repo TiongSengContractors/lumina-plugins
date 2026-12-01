@@ -1,6 +1,6 @@
 {
   "name": "memo",
-  "version": "0.3.2",
+  "version": "0.4.0",
   "description": "Look up and share project lessons in Lumina Memo.",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",

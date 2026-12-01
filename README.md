@@ -14,9 +14,9 @@ Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo 
 | `/memo:brief <task>` | Gathers the conventions that apply to a task before you start. |
 | `/memo:search [project] <question>` | Searches one project's lessons. |
 | `/memo:memory <memory-id>` | Shows one lesson with its source and version. |
-| `/memo:list [mine] [words]` | Lists a project's current lessons, or only yours, newest first. |
+| `/memo:list [mine] [topic] [words]` | Lists a project's current lessons grouped by topic, or one topic, or only yours. |
 | `/memo:check [what to check]` | Compares current work against the project's lessons. |
-| `/memo:remember <lesson>` | Saves a lesson to the project after you confirm the text. |
+| `/memo:remember [topic:] <lesson>` | Saves a lesson to the project, with an optional topic, after you confirm the text. |
 | `/memo:edit <lesson>` | Rewords one of your lessons after you confirm the new text. Administrators can edit any. |
 | `/memo:delete <lesson>` | Removes one of your lessons after you confirm. Administrators can remove any. |
 

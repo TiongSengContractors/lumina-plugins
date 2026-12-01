@@ -11,7 +11,7 @@ Search shared project lessons in Lumina Memo. The text the user gave with this c
    - If the user named one, match it against the titles and project IDs.
    - If exactly one project is readable, use it.
    - Otherwise ask the user which project to search, listing the titles. Do not search several projects and merge the results.
-3. Call `search_memories` with that `project_id` and a natural-language `query`. Keep the query in the user's language; lessons are stored in the language they were written in.
+3. Call `search_memories` with that `project_id` and a natural-language `query`. Keep the query in the user's language; lessons are stored in the language they were written in. If the user clearly asked about one topic and `list_topics` has it, pass `topic`; if that finds nothing relevant, search again without it before answering.
 4. Present each result with its text, its memory ID and the project title. Quote lesson text exactly, including any conditions or dates.
 5. If nothing relevant comes back, say so plainly. Do not present general knowledge as a project convention.
 
