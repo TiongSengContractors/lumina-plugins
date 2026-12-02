@@ -17,6 +17,7 @@ Shared project lessons from Lumina Memo. The plugin connects to the Lumina Memo 
 | `/memo:list [mine] [topic] [words]` | Lists a project's current lessons grouped by topic, or one topic, or only yours. |
 | `/memo:check [what to check]` | Compares current work against the project's lessons. |
 | `/memo:remember [topic:] <lesson>` | Saves a lesson to the project, with an optional topic, after you confirm the text. |
+| `/memo:attach <file> [memory-id]` | Attaches a local image or PDF drawing to a lesson you saved (or any, for an administrator), after you confirm. |
 | `/memo:edit <lesson>` | Rewords one of your lessons after you confirm the new text. Administrators can edit any. |
 | `/memo:delete <lesson>` | Removes one of your lessons after you confirm. Administrators can remove any. |
 
