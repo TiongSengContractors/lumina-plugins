@@ -18,4 +18,4 @@ Saved lessons are read by everyone with access to the project, so follow every s
 8. Show the exact final text, the topic (or "no topic") and the project title, and wait for the user to confirm or change them.
 9. Call `add_memory` with the `project_id`, the confirmed `text`, and `topic` when there is one.
 10. Report the memory ID and topic. If the server refuses, say the account lacks permission to share to this project; do not retry with another project.
-11. If the user asked to keep a file with the lesson, or the lesson came from a drawing or photo the user pointed to as a file in this conversation, ask once whether to attach it. Only on a yes, attach it to the new memory ID by following the `attach` command's steps 4 to 10.
+11. If the user asked to keep files with the lesson, or the lesson came from drawings or photos the user pointed to as files in this conversation, ask once whether to attach them, listing every such file. Only on a yes, attach them to the new memory ID by following the `attach` command's steps 4 to 8; several files are confirmed together as one list.
